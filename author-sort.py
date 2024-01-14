@@ -1,6 +1,10 @@
 #This script helps to create the lexicographic order in the author list file
 #How to: Just add a blog link in the existing 'blog-list.md' file and run this script
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import re
 import collections
 
